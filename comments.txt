@@ -1,0 +1,280 @@
+yuvan@yuvan:~/docker_sample/image$ history
+    1  git clone "https://github.com/jagadeeshkanna97/docker_sample.git"
+    2  git clone https://github.com/jagadeeshkanna97/docker_sample.git
+    3  docker --version
+    4  ls
+    5  cd ..
+    6  rm -rf docker_sample
+    7  ls
+    8  ls -a
+    9  cd ..
+   10  git clone https://github.com/jagadeeshkanna97/docker_sample.git
+   11  ls
+   12  cd docker_sample
+   13  ls
+   14  touch Dockerfile
+   15  ls
+   16  docker build -t my-node-app .
+   17  sudo docker build -t my-node-app .
+   18  ls
+   19  cd docker_sample
+   20  ls
+   21  cd ..
+   22  docker build -t my-node-app .
+   23  sudo docker build -t my-node-app .
+   24  pwd
+   25  ls
+   26  cd docker_sample
+   27  sudo docker build -t my-node-app .
+   28  docker run -d -p 3000:3000 my-node-app
+   29  sudo usermod -aG docker $USER
+   30  docker ps
+   31  sudo usermod -aG docker $USER
+   32  docker ps
+   33  sudo groupadd docker
+   34  sudo usermod -aG docker yuvan
+   35  groups
+   36  docker ps
+   37  group
+   38  groups
+   39  getent group docker
+   40  sudo usermod -aG docker yuvan
+   41  grep docker /etc/group
+   42  groups
+   43  sudo usermod -aG docker $USER
+   44  sudo su - $USER
+   45  groups
+   46  docker ps
+   47  grep docker /etc/group
+   48  docker run -d -p 3000:3000 my-node-app
+   49  docker ps
+   50  npm start
+   51  sudo apt install npm
+   52  docker logs 7c41afc838f0
+   53  docker logs $(docker 
+   54  sudo apt remove npm
+   55  sudo apt purge npm
+   56  docker logs 7c41afc838f0
+   57  docker ps
+   58  docker build -t my-node-app .
+   59  sudo docker build -t my-node-app .
+   60  docker ps
+   61  sudo docker build -t my-node-app .
+   62  groups
+   63  sudo groupadd docker
+   64  groups
+   65  sudo usermod -aG docker yuvan
+   66  sudo groupadd docker
+   67  groups
+   68  docker logs 7c41afc838f0
+   69  docker build -t my-node-app .
+   70  sudo docker build -t my-node-app .
+   71  sudo usermod -aG docker $USER
+   72  newgrp docker
+   73  groups
+   74  docker ps
+   75  docker run -d -p 3000:3000 my-node-app
+   76  docker run
+   77  docker ps
+   78  docker run -d -p 3000:3000 my-node-app
+   79  grep docker /etc/group
+   80  docker ps
+   81  docker logs 7c41afc838f0
+   82  docker logs $(docker ps -q)
+   83  docker image
+   84  App running on port 3000
+   85  docker stop $(docker ps -q)
+   86  docker rm $(docker ps -aq)
+   87  docker build -t my-node-app .
+   88  docker run -d -p 3000:3000 my-node-app
+   89  docker ps
+   90  http://localhost:3000
+   91  docker ps
+   92  cd image
+   93  touch 
+   94  touch Dockerfile1
+   95  sudo docker build -t nginx_host:latest
+   96  sudo docker build -t nginx_host:latest .
+   97  ls -l
+   98  sudo docker build -t nginx_host:latest .
+   99  cd sample
+  100  sudo docker build -t nginx_host:latest .
+  101  cd ..
+  102  sudo docker build -t nginx_host:latest .
+  103  ls
+  104  cd sample
+  105  ls
+  106  sudo docker build -t nginx_host:latest .
+  107  ls
+  108  sudo docker build -t nginx_host:latest .
+  109  sudo docker run -d -p 8080:80 nginx_host:latest
+  110  docker ps
+  111  http://localhost:8080
+  112  docker stop $(docker ps -q)
+  113  docker rm $(docker ps -aq)
+  114  sudo docker build -t nginx_host:latest .
+  115  sudo docker run -d -p 8080:80 nginx_host:latest
+  116  ls
+  117  http://localhost:8080
+  118  mv "(556) YouTube.html" index.html
+  119  sudo docker build -t nginx_host:latest .
+  120  sudo docker run -d -p 8080:80 nginx_host:latest
+  121  java -version
+  122  sudo apt updat
+  123  sudo apt update
+  124  java --version
+  125  java -version
+  126  sudo apt update
+  127  sudo apt install fontconfig openjdk-21-jre
+  128  sudo apt update
+  129  sudo apt install fontconfig openjdk-21-jre
+  130  ps -p 17125 -o pid,cmd
+  131  sudo kill -9 17125
+  132  sudo dpkg --configure -a
+  133  sudo apt update
+  134  sudo apt install fontconfig openjdk-21-jre
+  135  sudo apt --fix-broken install
+  136  sudo dpkg --configure -a
+  137  sudo apt-get -f install
+  138  sudo apt --fix-broken install
+  139  sudo apt update
+  140  sudo apt install openjdk-21-jre-headless
+  141  java -version
+  142  sudo wget -O /etc/apt/keyrings/jenkins-keyring.asc   https://pkg.jenkins.io/debian-stable/jenkins.io-2026.key
+  143  echo "deb [signed-by=/etc/apt/keyrings/jenkins-keyring.asc]"   https://pkg.jenkins.io/debian-stable binary/ | sudo tee   /etc/apt/sources.list.d/jenkins.list > /dev/null
+  144  sudo apt update
+  145  sudo apt install jenkins
+  146  sudo systemctl enable jenkins
+  147  sudo systemctl start jenkins
+  148  systemctl status jenkins
+  149  journalctl -xeu jenkins.service
+  150  java -version
+  151  sudo tail -n 50 /var/log/jenkins/jenkins.log
+  152  dpkg -l | grep jenkins
+  153  ls -l /usr/share/jenkins/jenkins.war
+  154  sudo apt remove --purge jenkins -y
+  155  sudo rm -rf /usr/share/jenkins
+  156  sudo rm -rf /var/lib/jenkins
+  157  sudo rm -rf /etc/default/jenkins
+  158  sudo apt autoremove -y
+  159  sudo apt update
+  160  sudo apt upgrade -y
+  161  sudo apt remove --purge jenkins -y
+  162  sudo rm -rf /usr/share/jenkins
+  163  sudo rm -rf /var/lib/jenkins
+  164  sudo rm -rf /etc/default/jenkins
+  165  sudo apt autoremove -y
+  166  sudo apt update
+  167  sudo apt upgrade -y
+  168  sudo apt update
+  169  sudo apt install fontconfig openjdk-21-jre -y
+  170  java -version
+  171  sudo wget -O /usr/share/keyrings/jenkins-keyring.asc https://pkg.jenkins.io/debian-stable/jenkins.io-2023.key
+  172  echo "deb [signed-by=/usr/share/keyrings/jenkins-keyring.asc] \
+  173  https://pkg.jenkins.io/debian-stable binary/" | sudo tee /etc/apt/sources.list.d/jenkins.list > /dev/null
+  174  sudo apt update
+  175  sudo systemctl stop apt-daily.service
+  176  sudo systemctl stop apt-daily-upgrade.service
+  177  sudo dpkg --configure -a
+  178  sudo mkdir -p /etc/apt/keyrings
+  179  sudo wget -O /etc/apt/keyrings/jenkins-keyring.asc https://pkg.jenkins.io/debian-stable/jenkins.io-2026.key
+  180  echo "deb [signed-by=/etc/apt/keyrings/jenkins-keyring.asc] \
+  181  https://pkg.jenkins.io/debian-stable binary/" | sudo tee /etc/apt/sources.list.d/jenkins.list > /dev/null
+  182  sudo apt updat
+  183  sudo apt update
+  184  sudo apt install jenkins -y
+  185  ps aux | grep apt
+  186  sudo kill -9 <PID>
+  187  sudo dpkg --configure -a
+  188  sudo apt install jenkins -y
+  189  sudo kill -9 <PID>
+  190  ps -p 75986 -o pid,cmd
+  191  sudo systemctl stop apt-daily.service
+  192  sudo systemctl stop apt-daily-upgrade.servic
+  193  sudo systemctl stop apt-daily-upgrade.service
+  194  sudo systemctl stop apt-daily.servic
+  195  sudo systemctl stop apt-daily.time
+  196  sudo systemctl stop apt-daily.timer
+  197  sudo systemctl stop apt-daily-upgrade.timer
+  198  sudo systemctl disable apt-daily.timer
+  199  sudo systemctl disable apt-daily-upgrade.timer
+  200  ps -p 75986 -o pid,cmd
+  201  sudo kill -9 75986
+  202  sudo dpkg --configure -a
+  203  ps -p 75986 -o pid,cmd
+  204  sudo apt clea
+  205  sudo apt clean
+  206  sudo apt update
+  207  sudo apt install jenkins -y
+  208  sudo systemctl start jenkins
+  209  sudo reboot
+  210  sudo systemctl start jenkins
+  211  sudo reboot
+  212  sudo pro status
+  213  ls
+  214  ifconfig
+  215  sudo apt install net-tools
+  216  sudo apt update
+  217  ifconfig
+  218  sudo apt install net-tools
+  219  ip a
+  220  ifconfig
+  221  sudo apt update
+  222  sudo apt install ca-certificates curl
+  223  sudo install -m 0755 -d /etc/apt/keyrings
+  224  sudo curl -fsSL https://download.docker.com/linux/ubuntu/gpg -o /etc/apt/keyrings/docker.asc
+  225  curl -fsSL https://download.docker.com/linux/ubuntu/gpg -o /etc/apt/keyrings/docker.asc
+  226  sudo chmod a+r /etc/apt/keyrings/docker.asc
+  227  sudo tee /etc/apt/source.list.d/docker.sources <<EOF
+  228  Types: deb
+  229  URI: https://download.docker.com/linux/ubuntu
+  230  Suites: $(. /etc/os-release && echo "${UBUNTU_CODENAME:-$VERSION_CODENAME}")
+  231  Components: stable
+  232  Signed-By: /etc/apt/keyrings/docker.asc
+  233  EOF
+  234  sudo apt update
+  235  sudo apt install docker-ce-cli containerd.io docker-buildx-plugin docker-compose-plugin
+  236  sudo apt install docker-ce docker-ce-cli containerd.io docker-buildx-plugin docker-compose-plugin
+  237  sudo systemctl status docker
+  238  sudo apt install docker-ce docker-ce-cli containerd.io docker-buildx-plugin docker-compose-plugin
+  239  sudo apt update
+  240  sudo apt install docker-ce docker-ce-cli containerd.io docker-buildx-plugin docker-compose-plugin
+  241  sudo apt remove docker docker-engine docker.io containerd runc
+  242  sudo apt update
+  243  sudo install -m 0755 -d /etc/apt/keyrings
+  244  echo \
+  245  sudo install -m 0755 -d /etc/apt/keyrings
+  246  curl -fsSL https://download.docker.com/linux/ubuntu/gpg | sudo tee /etc/apt/keyrings/docker.gpg > /dev/null
+  247  sudo chmod a+r /etc/apt/keyrings/docker.gpg
+  248  sudo apt update
+  249  sudo apt install docker-ce docker-ce-cli containerd.io docker-buildx-plugin docker-compose-plugin
+  250  sudo apt remove docker docker-engine docker.io containerd runc
+  251  sudo apt update
+  252  apt list --upgradable
+  253  sudo apt install ca-certificates curl gnupg
+  254  sudo install -m 0755 -d /etc/apt/keyrings
+  255  curl -fsSL https://download.docker.com/linux/ubuntu/gpg | sudo tee /etc/apt/keyrings/docker.gpg > /dev/null
+  256  sudo chmod a+r /etc/apt/keyrings/docker.gpg
+  257  sudo apt install docker-ce docker-ce-cli containerd.io docker-buildx-plugin docker-compose-plugin
+  258  echo \
+  259  sudo apt update
+  260  sudo apt install docker-ce docker-ce-cli containerd.io docker-buildx-plugin docker-compose-plugin
+  261  sudo rm -f /etc/apt/sources.list.d/docker.list
+  262  echo "deb [arch=$(dpkg --print-architecture) signed-by=/etc/apt/keyrings/docker.gpg] https://download.docker.com/linux/ubuntu $(. /etc/os-release && echo $VERSION_CODENAME) stable" | sudo tee /etc/apt/sources.list.d/docker.list > /dev/null
+  263  sudo apt update
+  264  sudo rm -f /etc/apt/keyrings/docker.gpg
+  265  sudo mkdir -p /etc/apt/keyrings
+  266  curl -fsSL https://download.docker.com/linux/ubuntu/gpg | sudo gpg --dearmor -o /etc/apt/keyrings/docker.gpg
+  267  sudo chmod a+r /etc/apt/keyrings/docker.gpg
+  268  sudo apt update
+  269  sudo apt install docker-ce docker-ce-cli containerd.io docker-buildx-plugin docker-compose-plugin
+  270  docker --version
+  271  ifconif
+  272  ifconfig
+  273  ip a
+  274  history
+  275  sudo systemctl status jenkins
+  276  cd imagea
+  277  cd image
+  278  sudo cat /var/lib/jenkins/secrets/initialAdminPassword
+  279  history
